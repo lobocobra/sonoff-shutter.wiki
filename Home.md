@@ -15,6 +15,7 @@
  * ShutStdPulseTDsec1/2   (standard pulsetime to be set afer any movements)
  * Setoption 80 enable Shutter function
  * Setoption 81 enable Interlock Split (if set interlock will be activated on next push)
+=> This code is fully working but is currently integrated into the RELAY branch.
 
 **RELAY supported commands:**
  * --- Configuration
@@ -43,3 +44,4 @@
  * BrennerCorrCycleSec       after each cycle is done, reduce from BRENNERttl, in my case the device starts up 11sec before burning starts (0 - 600)
  * BRENNERoelprice10000l     price of 10'000l oil to have price per cent
  * BRENNERpowerprice100kw    price of 100KW power to have price per cent
+=> This code is fully working but will be integrated into the RELAY branch.
