@@ -26,10 +26,10 @@ Configuration
  * relayUnitDivisor1-4(integer: unit divisor, e.g. factor 1000 for 1 m3 of water)
  * relayCostFactor1-4 (float, price of 1 unit, e.g. for 1m3 water)
  * relaycurrency1     (string: max 6 long, name of the currency, eg Dollar or "$")
-Show status / set value
+* Show status / set value
  * relayOnDsec1-4     (status of how many seconds the relay 1-4 was on)
  * relayStarts1-4     (how many times the relay was turned on)
-Commands
+* Commands
  * relayConsumption   (calculate/show how many units were used so far and how much they cost, apply delay corrections) 
  * relayReset         (reset the operational variables but not the configuration, set DSEC,starts at 0)
 
