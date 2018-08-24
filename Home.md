@@ -19,17 +19,17 @@
 => This code is fully working but is currently integrated into the RELAY branch.
 
 **RELAY supported commands:**
- * --- Configuration
+--- Configuration
  * relayDelayDsec1-4  (integer: delay between relay activation and DSEC are counted, e.g. water sprinkler needs 95 DSEC before the water comes out)
  * relayDsecFactor1-4 (float: multiplicator of Dsec, e.g. how many liter water are used per Dsec)
  * relayUnit          (string: max 8 long, e.g. m3 or Ltr/h
  * relayUnitDivisor1-4(integer: unit divisor, e.g. factor 1000 for 1 m3 of water)
  * relayCostFactor1-4 (float, price of 1 unit, e.g. for 1m3 water)
  * relaycurrency1     (string: max 6 long, name of the currency, eg Dollar or "$")
- * --- Show status / set value
+--- Show status / set value
  * relayOnDsec1-4     (status of how many seconds the relay 1-4 was on)
  * relayStarts1-4     (how many times the relay was turned on)
- * --- Commands
+--- Commands
  * relayConsumption   (calculate/show how many units were used so far and how much they cost, apply delay corrections) 
  * relayReset         (reset the operational variables but not the configuration, set DSEC,starts at 0)
 
