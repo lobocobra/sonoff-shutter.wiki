@@ -18,7 +18,7 @@
 
 => This code is fully working but is currently integrated into the RELAY branch.
 
-**RELAY supported commands:**
+**RELAY supported commands:** This is the overworked function, that can be used more generally. I use it for my sprinkler, to measure how much water I use. The SHUTTER and HEATING function will be integrated bit by bit into this new code.
 * **Configuration**
  * relayDelayDsec1-4  (integer: delay between relay activation and DSEC are counted, e.g. water sprinkler needs 95 DSEC before the water comes out)
  * relayDsecFactor1-4 (float: multiplicator of Dsec, e.g. how many liter water are used per Dsec)
