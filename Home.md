@@ -47,3 +47,8 @@
  * BRENNERpowerprice100kw    price of 100KW power to have price per cent
 
 => This code is fully working but will be integrated into the RELAY branch.
+
+**BRANCH handling**
+MASTER represents always the original ARENDST firmware the code is based from. If it is behind, then this version is the base for the mods.
+Each mod has its own branch. So depending what MOD you want you need to select the branch. 
+=> Default is currently SHUTTER as it is the most asked one. This will change in the future.
