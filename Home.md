@@ -12,7 +12,7 @@
  * shutterGoPercent1/2    (1-100%, current or move to)
  * shutStartDelayDSec1/2  (time your motor needs to do a movement)
  * shutLagUpwardsDSec1/2  (additional time your motor needs to go upwards)
- * ShutStdPulseTDsec1/2   (standard pulsetime to be set afer any movements)
+ * ShutStdPulseTDsec1/2   (standard pulsetime to be set afer any movements, but can not be higher than shutterMaxDsec)
  * Setoption 80 enable Shutter function
  * Setoption 81 enable Interlock Split (if set interlock will be activated on next push)
 
