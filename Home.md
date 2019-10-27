@@ -3,6 +3,11 @@
 * This year I had then the idea to also controll shutter by SONOFF and created the SPLIT function and later below SHUTTER mod.
 * The newest project is now, to have a mod to measure how much water my sprinkler is using. What is new, is that I want to merge the 3 use cases into 1 code. The code is ready and already productive. See the respective RELAY branch.
 
+!!! How to remove shutter function from arendst build
+Unfortunately there is now a not so performant version copy my code in the arendst firmware. 
+=> If you need full control over your shutter, just delete xdrv_27_shutter.ino.
+Respectively take it from here. I will keep the shutter function here up to date and it is compatible with Node-Red sun position (which is not the case for the code in the arendst firmware). 
+
 **Shutter supported commands:**
 *6.1.1k lobocobra added sutter & split functionalliy /driver
  Shutter adaptation of lobocobra you can use following commands // enter DeciSec = Sec*10
