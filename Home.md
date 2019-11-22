@@ -49,7 +49,7 @@ Respectively take it from here. I will keep the shutter function here up to date
  * BRENNERoelmincapacity     not used, will in future shut down the device, when the oiltank is empty to prevent issues with dirty oil 
  * BrennerCorrCycleSec       after each cycle is done, reduce from BRENNERttl, in my case the device starts up 11sec before burning starts (0 - 600)
  * BRENNERoelprice100l     price of 100l oil to have price per cent
- * BRENNERpowerprice100kw    price of 100KW power to have price per cent
+ * BRENNERPowerPrice1kwh    price of 1KW power to have price per cent
 
 => This code is fully working but will be integrated into the RELAY branch.
 
