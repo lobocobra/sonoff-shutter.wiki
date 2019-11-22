@@ -44,11 +44,11 @@ Respectively take it from here. I will keep the shutter function here up to date
  * BRENNERcycle              without paramater it gives you how many cycles you had, keep it in sync with when you last time manually updated oil tank
  * BRENNERoelstand           without parameter it gives you the calculated value how much oil you have, with a paramater (limits capacity check) it will overwrite the current value
  * BRENNERoeltemp            not used, will be used to calculate the oil at 15° // will need temp surveillance of oil tank
- * BRENNERoelverb1000H       enter how much oil your device is using in 1000h continous burning mode (why 1000? I want 3 digits and do not want to change code too much to accept float
+ * BRENNERoelverb1H       enter how much oil your device is using in 1000h continous burning mode
  * BRENNERoelmaxcapacity     not used, will in future give the info how many % is used
  * BRENNERoelmincapacity     not used, will in future shut down the device, when the oiltank is empty to prevent issues with dirty oil 
  * BrennerCorrCycleSec       after each cycle is done, reduce from BRENNERttl, in my case the device starts up 11sec before burning starts (0 - 600)
- * BRENNERoelprice10000l     price of 10'000l oil to have price per cent
+ * BRENNERoelprice100l     price of 100l oil to have price per cent
  * BRENNERpowerprice100kw    price of 100KW power to have price per cent
 
 => This code is fully working but will be integrated into the RELAY branch.
