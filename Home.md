@@ -39,17 +39,23 @@ Respectively take it from here. I will keep the shutter function here up to date
  * relayReset         (reset the operational variables but not the configuration, set DSEC,starts at 0)
 
 **Heating control supported commands**
- * POWERhigh and POWERlow, which will trigger the counting.
+ * POWERhigh                 seconds are counted once powerhigh is passed
+ * POWERlow                  seconds continue to be counted till we go below this limit
  * BRENNERttl                without paramater it gives you how many SEC your devices worked, keep it in sync with when you last time manually updated oil tank !!! if not in sync your calculation how much is left, is wrong
  * BRENNERcycle              without paramater it gives you how many cycles you had, keep it in sync with when you last time manually updated oil tank
- * BRENNERoelstand           without parameter it gives you the calculated value how much oil you have, with a paramater (limits capacity check) it will overwrite the current value
- * BRENNERoeltemp            not used, will be used to calculate the oil at 15° // will need temp surveillance of oil tank
- * BRENNERoelverb1H       enter how much oil your device is using in 1000h continous burning mode
+ * BRENNERoelstand           with paramaeter -1: report oil level, how it was at brennerttl 0 and cycle 0 !!! BUT THE VOLUME AT 15° corrected, as you pay at this temperature with a paramater >0 :  corrects the starting oli level when BrennerSec was at 0 and cycles was at 0 // NEVER change this value to current oil level, whithout resetting cycles and ttlsec
+ *                             without parameter: calculate oil level
+ * BRENNERoeltemp            inline the code calculates the vaolume at 15° if the reported temp is between >=10° -<=40°
+ * BRENNERoelverb1H          enter how much oil your device is using in 1h in continous burning mode, TEMP of oil is not respected as it burns always at same temp 
  * BRENNERoelmaxcapacity     not used, will in future give the info how many % is used
  * BRENNERoelmincapacity     not used, will in future shut down the device, when the oiltank is empty to prevent issues with dirty oil 
  * BrennerCorrCycleSec       after each cycle is done, reduce from BRENNERttl, in my case the device starts up 11sec before burning starts (0 - 600)
  * BRENNERoelprice100l     price of 100l oil to have price per cent
  * BRENNERPowerPrice1kwh    price of 1KW power to have price per cent
+ * BRENNERfalseAlertSec      insruct code to ignore any cycle with less than this number of sec, can improve highly quality of poor POW measurement. If you know that a cycle is at least 30sec, put it to 30
+ * - BRENNERreset              reset all variables to 0 ! yesterday and today are then gone
+ *                             -999 to reset all
+ *                             -1 to reset only history
 
 => This code is fully working but will be integrated into the RELAY branch.
 
