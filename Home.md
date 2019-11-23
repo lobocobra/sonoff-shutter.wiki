@@ -41,7 +41,7 @@ Respectively take it from here. I will keep the shutter function here up to date
 **Heating control supported commands**
  * POWERhigh                 seconds are counted once powerhigh is passed
  * POWERlow                  seconds continue to be counted till we go below this limit
- * BRENNERttl                without paramater it gives you how many SEC your devices worked, keep it in sync with when you last time manually updated oil tank !!! if not in sync your calculation how much is left, is wrong
+ * BRENNERttl                without paramater it gives you how many SEC your devices worked without correction!, keep it in sync with when you last time manually updated oil tank !!! if not in sync your calculation how much is left, is wrong !!! if you look at MQTT value sent, then it is corrected with delaystart
  * BRENNERcycle              without paramater it gives you how many cycles you had, keep it in sync with when you last time manually updated oil tank
  * BRENNERoelstand           with paramaeter -1: report oil level, how it was at brennerttl 0 and cycle 0 !!! BUT THE VOLUME AT 15° corrected, as you pay at this temperature with a paramater >0 :  corrects the starting oli level when BrennerSec was at 0 and cycles was at 0 // NEVER change this value to current oil level, whithout resetting cycles and ttlsec
  *                             without parameter: calculate oil level
